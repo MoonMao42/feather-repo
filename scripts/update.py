@@ -223,6 +223,38 @@ def build_github_app(
     return app_entry
 
 
+def build_upstream_source_app(cfg: dict) -> dict:
+    feed = http_get_json(cfg["feed_url"])
+    assert isinstance(feed, dict)
+    match_name = cfg.get("match_name")
+    match_bundle = cfg.get("match_bundle")
+    matched = None
+    for app in feed.get("apps", []):
+        if match_name and app.get("name") == match_name:
+            matched = dict(app)
+            break
+        if match_bundle and app.get("bundleIdentifier") == match_bundle:
+            matched = dict(app)
+            break
+    if not matched:
+        raise RuntimeError(
+            f"App not found in upstream feed {cfg['feed_url']} (name={match_name}, bundle={match_bundle})"
+        )
+    max_versions = int(cfg.get("max_versions", 5))
+    if "versions" in matched and isinstance(matched["versions"], list):
+        matched["versions"] = matched["versions"][:max_versions]
+        if matched["versions"]:
+            latest = matched["versions"][0]
+            matched.setdefault("version", latest.get("version", ""))
+            matched["versionDate"] = latest.get("date") or matched.get("versionDate", "")
+            matched["downloadURL"] = latest.get("downloadURL") or matched.get("downloadURL", "")
+            matched["size"] = latest.get("size") or matched.get("size", 0)
+    for override_key in ("name", "subtitle", "localizedDescription", "iconURL", "tintColor"):
+        if cfg.get(override_key):
+            matched[override_key] = cfg[override_key]
+    return matched
+
+
 def build_static_app(cfg: dict) -> dict:
     versions = cfg["versions"]
     latest = versions[0]
@@ -292,6 +324,8 @@ def main() -> None:
         src_type = app_cfg.get("source", "github_release")
         if src_type == "github_release":
             apps_out.append(build_github_app(app_cfg, token=token, cache=cache))
+        elif src_type == "upstream_source":
+            apps_out.append(build_upstream_source_app(app_cfg))
         elif src_type == "static":
             apps_out.append(build_static_app(app_cfg))
         else:

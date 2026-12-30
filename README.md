@@ -17,6 +17,7 @@ https://raw.githubusercontent.com/MoonMao42/feather-repo/main/source.json
 | --- | --- | --- | --- | --- |
 | **NS Connect** | 1.12.2 (`20261230162124`) | `com.mistj.nodeseek` | 17.0 MB | 2026-12-30 |
 | **Reza** | 13.5 (`34676`) | `app.swiftgram.ios` | 127.3 MB | 2026-12-30 |
+| **YouTube Plus** | 21.50.4 | `com.google.ios.youtube` | 156.1 MB | 2026-12-21 |
 <!-- APPS_TABLE_END -->
 
 ## 新增应用

@@ -44,6 +44,14 @@
       "tintColor": "#26A5E4",
       "iconURL": "https://reza.vki.im/assets/icon.png",
       "screenshotURLs": []
+    },
+    {
+      "source": "upstream_source",
+      "feed_url": "https://raw.githubusercontent.com/dvntm0/AltStore/main/feather.json",
+      "match_name": "YouTube Plus (iOS17+)",
+      "max_versions": 3,
+      "name": "YouTube Plus",
+      "subtitle": "去广告 · 后台播放 · 画中画 · SponsorBlock"
     }
   ]
 }
