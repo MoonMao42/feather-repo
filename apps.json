@@ -1,0 +1,35 @@
+{
+  "repo": {
+    "name": "MoonMao Feather Source",
+    "subtitle": "自动追踪 GitHub Releases 的自签 iOS 软件源",
+    "identifier": "top.moonmao.feather-repo",
+    "iconURL": "https://github.com/MoonMao42.png",
+    "website": "https://github.com/MoonMao42/feather-repo",
+    "tintColor": "#4F7CFF"
+  },
+  "apps": [
+    {
+      "source": "github_release",
+      "repo": "tyrad/nodeseek",
+      "asset_pattern": "\\.ipa$",
+      "max_versions": 5,
+      "include_prerelease": false,
+      "skip_title_prefixes": [
+        "【已被新版替代】"
+      ],
+      "name": "NS Connect",
+      "developerName": "tyrad",
+      "subtitle": "NodeSeek 原生开源 iOS 客户端",
+      "localizedDescription": "NS Connect 是 NodeSeek 的原生开源 iOS 客户端，支持原生渲染帖子与 NQ 测评报告、关键词特别关注、自动签到、NodeImage 传图、Komari 等探针桌面小组件，以及自建 ns-apns 锁屏推送。",
+      "tintColor": "#3B82F6",
+      "iconURL": "https://raw.githubusercontent.com/tyrad/nodeseek/main/nodeseek/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/iphone-home.jpg",
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/iphone-hot-list.jpg",
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/post-detail.jpg",
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/iphone-probe.jpg",
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/nq-report.jpg"
+      ]
+    }
+  ]
+}

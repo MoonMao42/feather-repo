@@ -1,0 +1,82 @@
+{
+  "name": "MoonMao Feather Source",
+  "subtitle": "自动追踪 GitHub Releases 的自签 iOS 软件源",
+  "identifier": "top.moonmao.feather-repo",
+  "iconURL": "https://github.com/MoonMao42.png",
+  "website": "https://github.com/MoonMao42/feather-repo",
+  "tintColor": "#4F7CFF",
+  "apps": [
+    {
+      "name": "NS Connect",
+      "bundleIdentifier": "com.mistj.nodeseek",
+      "developerName": "tyrad",
+      "subtitle": "NodeSeek 原生开源 iOS 客户端",
+      "localizedDescription": "NS Connect 是 NodeSeek 的原生开源 iOS 客户端，支持原生渲染帖子与 NQ 测评报告、关键词特别关注、自动签到、NodeImage 传图、Komari 等探针桌面小组件，以及自建 ns-apns 锁屏推送。",
+      "iconURL": "https://raw.githubusercontent.com/tyrad/nodeseek/main/nodeseek/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#3B82F6",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/iphone-home.jpg",
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/iphone-hot-list.jpg",
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/post-detail.jpg",
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/iphone-probe.jpg",
+        "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/nq-report.jpg"
+      ],
+      "appPermissions": {},
+      "version": "1.12.2",
+      "versionDate": "2026-12-30T08:38:47Z",
+      "versionDescription": "## Build\n\n- Version: 1.12.2\n- Build number: 20261230162124\n- Source ref: ios/v1.12.2\n- Previous tag: ios/v1.12.1-build.20261230154104\n- Commit: 8ab4cc1e54891eecbffb8304c19ecbfc428bb9d6\n\n## Changes\n\n本次构建无面向用户的功能变更，详见下方工程与文档变更。\n\n<details>\n<summary>工程与文档变更（1 条）</summary>\n\n- `build(release)` 版本号升至 1.12.2 (`8ab4cc1`)\n\n</details>\n\n**Full Changelog**: https://github.com/tyrad/nodeseek/compare/ios/v1.12.1-build.20261230154104...ios/v1.12.2-build.20261230162124",
+      "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.12.2-build.20261230162124/nodeseek.ipa",
+      "size": 17855762,
+      "versions": [
+        {
+          "version": "1.12.2",
+          "date": "2026-12-30T08:38:47Z",
+          "localizedDescription": "## Build\n\n- Version: 1.12.2\n- Build number: 20261230162124\n- Source ref: ios/v1.12.2\n- Previous tag: ios/v1.12.1-build.20261230154104\n- Commit: 8ab4cc1e54891eecbffb8304c19ecbfc428bb9d6\n\n## Changes\n\n本次构建无面向用户的功能变更，详见下方工程与文档变更。\n\n<details>\n<summary>工程与文档变更（1 条）</summary>\n\n- `build(release)` 版本号升至 1.12.2 (`8ab4cc1`)\n\n</details>\n\n**Full Changelog**: https://github.com/tyrad/nodeseek/compare/ios/v1.12.1-build.20261230154104...ios/v1.12.2-build.20261230162124",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.12.2-build.20261230162124/nodeseek.ipa",
+          "size": 17855762,
+          "buildVersion": "20261230162124",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.12.1",
+          "date": "2026-12-30T08:14:34Z",
+          "localizedDescription": "## Build\n\n- Version: 1.12.1\n- Build number: 20261230154104\n- Source ref: main (workflow_dispatch)\n- Previous tag: ios/v1.12.0-build.20261228102051\n- Commit: 835cf95c35605605d30d7aab1020eb79b8afb327\n\n## Changes\n\n### 新功能\n- **详情页**：帖子和评论中可显示账号加入时间，新注册账号也能立即显示\n- **推送**：新增一键推送诊断和测试通知，便于排查推送问题\n\n### 问题修复\n- **小组件**：刷新失败后会提前重试，并保留历史读数，避免数据丢失\n\n<details>\n<summary>完整提交记录（5 条）</summary>\n\n- `feat(推送)` 新增一键推送诊断和测试通知 (`835cf95`)\n- `fix(probe)` 小组件刷新失败后提前重试，保留历史读数并记录诊断日志 (`8199639`)\n- `feat(detail)` 刚注册的账号也能马上显示加入时间 (`eb9b57d`)\n- `build(release)` 版本号升至 1.12.1 (`0e3f643`)\n- `feat(detail)` 帖子和评论里可显示账号加入时间 (`9c30e11`)\n\n</details>\n\n**Full Changelog**: https://github.com/tyrad/nodeseek/compare/ios/v1.12.0-build.20261228102051...ios/v1.12.1-build.20261230154104",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.12.1-build.20261230154104/nodeseek.ipa",
+          "size": 17855755,
+          "buildVersion": "20261230154104",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.12.0",
+          "date": "2026-12-28T02:41:31Z",
+          "localizedDescription": "## Build\n\n- Version: 1.12.0\n- Build number: 20261228102051\n- Source ref: main (workflow_dispatch)\n- Previous tag: ios/v1.11.1-build.20261224175850\n- Commit: dfc64c5538aaa50bf098e2a8637a38bd445e61d9\n\n## Changes\n\n### 新功能\n- **稍后阅读**：新增「稍后阅读」功能，没看完的帖子可以先存下来，下次接着上次的页码继续看。\n- **探针**：接入哪吒面板，并修正 CFSM 采样与小组件刷新。\n\n### 体验优化\n- **设置**：精简「剪贴板链接提示」的说明文字。\n\n### 问题修复\n- **详情页**：修复极端情况下嵌套十几层以上空引用的楼层一直加载不出来的问题。\n- **详情页**：修复引用嵌套约 60 层以上的帖子点开闪退的问题。\n- **详情页**：修复极端嵌套的 Markdown 链接、行内属性和引用分栏引发的闪退。\n- **深链**：为剪贴板提示预留粘贴按钮宽度，避免首次布局时消失。\n- **深链**：提升回到前台时剪贴板链接提示的稳定性。\n\n<details>\n<summary>完整提交记录（10 条）</summary>\n\n- `fix(deep-link)` 提升回到前台时剪贴板链接提示的稳定性 (`dfc64c5`)\n- `fix(deep-link)` 为剪贴板提示预留粘贴按钮宽度，避免首次布局时消失 (`af49c5c`)\n- `build(release)` 升至 1.12.0 并介绍稍后阅读和哪吒探针 (`79036cb`)\n- `test(e2e)` 优先使用指定模型密钥文件 (`592e308`)\n- `feat(探针)` 接入哪吒面板，修正 CFSM 采样和小组件刷新 (`cd14977`)\n- `ui(设置)` 精简「剪贴板链接提示」的说明文字 (`1c9315a`)\n- `feat(稍后阅读)` 新增「稍后阅读」，没看完的帖子可以先存下来，下次接着上次的页码看 (`3a85424`)\n- `fix(detail)` 修复极端嵌套的 Markdown 链接、行内属性和引用分栏引发的闪退 (`15e4b8f`)\n- `fix(detail)` 修复极限情况下，引用嵌套约 60 层以上的帖子点开闪退 (`31403c4`)\n- `fix(detail)` 修复极限情况下，嵌套十几层以上空引用的楼层一直加载不出来 (`6443ed8`)\n\n</details>\n\n**Full Changelog**: https://github.com/tyrad/nodeseek/compare/ios/v1.11.1-build.…",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.12.0-build.20261228102051/nodeseek.ipa",
+          "size": 17639732,
+          "buildVersion": "20261228102051",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.11.1",
+          "date": "2026-12-24T10:14:02Z",
+          "localizedDescription": "## Build\n\n- Version: 1.11.1\n- Build number: 20261224175850\n- Source ref: ios/v1.11.1\n- Previous tag: ios/v1.11.0-build.20261222212206\n- Commit: a059fd2817adeb6c770f73e94493ed02209d4263\n\n## Changes\n\n### 新功能\n- **深链**：复制 NodeSeek 链接后回到 App，可一键粘贴并直接打开对应内容。\n\n### 体验优化\n- **详情页**：测评图片分栏会根据图片高度自动调整，短图收起分栏、长图保留栏内滚动，并保证图片有足够的展示高度。\n- **设置**：「上滑时收起底部栏」选项注明需要 iOS 26 或更高版本。\n\n### 问题修复\n- **详情页**：修复重复打开大图后翻页时偶发闪退的问题。\n\n<details>\n<summary>完整提交记录（6 条）</summary>\n\n- `build(release)` 版本号升至 1.11.1 (`a059fd2`)\n- `ui(settings)` 「上滑时收起底部栏」注明需要 iOS 26 或更高版本 (`6cf22ea`)\n- `feat(deep-link)` 复制 NodeSeek 链接后回到 App，可一键粘贴打开 (`a6450bf`)\n- `ui(detail)` 测评分栏随短图收起，长图保留栏内滚动 (`adf0b98`)\n- `fix(detail)` 修复重复打开大图后翻页时偶发闪退 (`29e2416`)\n- `ui(detail)` 将测评图片分栏的最小展示高度设为 300pt (`fc9d58d`)\n\n</details>\n\n**Full Changelog**: https://github.com/tyrad/nodeseek/compare/ios/v1.11.0-build.20261222212206...ios/v1.11.1-build.20261224175850",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.11.1-build.20261224175850/nodeseek.ipa",
+          "size": 17108145,
+          "buildVersion": "20261224175850",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.11.0",
+          "date": "2026-12-22T13:37:29Z",
+          "localizedDescription": "## Build\n\n- Version: 1.11.0\n- Build number: 20261222212206\n- Source ref: main (workflow_dispatch)\n- Previous tag: ios/v1.10.0-build.20261221222237\n- Commit: 444141acabb931b48bb499006327507013bf1c6c\n\n## Changes\n\n### 新功能\n- **多语言**：设置里可以切换语言了，可选简体中文、繁体中文、英文或跟随系统，重新打开 App 后生效；同时补全了部分页面的繁体和英文翻译。\n- **首页**：新增「上滑自动收起底部栏」开关（默认关闭），可在「设置 › 首页」中开启；收起后反向滑动即可重新展开，发帖按钮会与底部栏同步收起和展开。\n\n### 体验优化\n- **设置**：设置页按使用场景重新分组，首页、帖子与私信相关选项收进子页面，浏览更清晰。\n- **签到**：说明文字明确自动签到仅在打开 App 时进行，关闭或处于后台时不会签到。\n- **设置**：缩短 iCloud 上次同步时间的显示，避免换行。\n\n### 问题修复\n- **新功能介绍**：首次安装后重新打开 App 不再重复弹出新功能介绍。\n- **设置**：修复移除账号后设置页可能闪退、登录状态不更新的问题。\n- **多语言**：切换语言后，网页访问在重新打开 App 前保持原来的语言；补齐新功能介绍、权限弹窗、日志与调试页的翻译，最近浏览时间跟随界面语言。\n- **首页**：修复反向滑动展开底部栏时突然蹦出、快速甩动漏掉展开，以及点小图标展开或切换分类后发帖按钮与底部栏不同步的问题；左右滑动切换分类时发帖按钮保持收起，点击分类标签才重新出现。\n\n<details>\n<summary>完整提交记录（20 条）</summary>\n\n- `build(release)` 升至 1.11.0 并更新新功能弹窗 (`444141a`)\n- `fix(首页)` 左右滑动换分类时发帖按钮保持收起，点分类标签才重新出现 (`cb78136`)\n- `build(release)` 版本号升至 1.10.1 (`4bb4d1e`)\n- `fix(首页)` 点小图标展开、切换分类后，发帖按钮与底部栏保持同步 (`f98c3f6`)\n- `refactor(探针)` 指标名由 App 和小组件各自翻译 (`2ebb8e8`)\n- `ui(首页)` 发帖按钮与底部栏同时收起、同时展开，动画节奏一致 (`0dfe609`)\n- `fix(首页)` 反向滑动时底部栏立即展开，快速甩动也不再漏掉 (`9811ca3`)\n- `ui(首页)` 反向滑动展开底部栏时增加过渡动画，不再突然蹦出 (`bb98ba1`)\n- `fea…",
+          "downloadURL": "https://github.com/tyrad/nodeseek/releases/download/ios/v1.11.0-build.20261222212206/nodeseek.ipa",
+          "size": 17058033,
+          "buildVersion": "20261222212206",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "minOSVersion": "15.0",
+      "buildVersion": "20261230162124"
+    }
+  ],
+  "news": []
+}
