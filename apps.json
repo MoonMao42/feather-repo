@@ -30,6 +30,20 @@
         "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/iphone-probe.jpg",
         "https://raw.githubusercontent.com/tyrad/nodeseek/main/screenshots/nq-report.jpg"
       ]
+    },
+    {
+      "source": "github_release",
+      "repo": "RegramDev/Regram-ios",
+      "asset_pattern": "^Reza-.*\\.ipa$",
+      "max_versions": 3,
+      "include_prerelease": false,
+      "name": "Reza",
+      "developerName": "RegramDev",
+      "subtitle": "Telegram 开源增强客户端 · 防撤回/去广告/AI翻译",
+      "localizedDescription": "Reza 是基于 Telegram iOS 最新源码维护的开源第三方客户端，支持 ReSieve 端侧广告过滤、全局与单会话防撤回/编辑历史/幽灵模式、多引擎 AI 翻译（支持自定义 OpenAI/Anthropic）、消息总结、语音转文字及深度外观定制。",
+      "tintColor": "#26A5E4",
+      "iconURL": "https://reza.vki.im/assets/icon.png",
+      "screenshotURLs": []
     }
   ]
 }

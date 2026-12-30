@@ -16,6 +16,7 @@ https://raw.githubusercontent.com/MoonMao42/feather-repo/main/source.json
 | 应用 | 版本 | Bundle ID | 大小 | 更新时间 (UTC) |
 | --- | --- | --- | --- | --- |
 | **NS Connect** | 1.12.2 (`20261230162124`) | `com.mistj.nodeseek` | 17.0 MB | 2026-12-30 |
+| **Reza** | 13.5 (`34676`) | `app.swiftgram.ios` | 127.3 MB | 2026-12-30 |
 <!-- APPS_TABLE_END -->
 
 ## 新增应用

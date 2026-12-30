@@ -161,10 +161,14 @@ def build_github_app(
         notes = clean_release_notes(rel.get("body"))
 
         meta = cache.get(download_url)
-        # Always inspect IPA for the newest release if not cached; for older releases inspect too if uncached
-        if not meta or not meta.get("bundleIdentifier") or not meta.get("version"):
+        should_inspect = (not meta or not meta.get("bundleIdentifier") or not meta.get("version")) and (
+            len(versions) == 0 or not cfg.get("inspect_latest_only", True)
+        )
+        if should_inspect:
             print(f"[inspect] {repo} -> {download_url}", file=sys.stderr)
             meta = inspect_ipa(download_url, token=token)
+        elif not meta:
+            meta = {}
 
         ver_str = meta.get("version") or parse_version_from_tag(rel.get("tag_name", ""))
         build_ver = meta.get("buildVersion") or ""
